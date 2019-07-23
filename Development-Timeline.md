@@ -1,5 +1,3 @@
-## Development Timeline
-
 Here's the pipeline development timeline as found in the [overall SOXS build schedule](https://github.com/thespacedoctor/soxs-pipeline/blob/master/planning/SOXS-Build-Schedule.pdf) (as of July 10, 2019, see page 6):
 
 [![](https://live.staticflickr.com/65535/48249821706_4a0972da53_o.png)](https://live.staticflickr.com/65535/48249821706_4a0972da53_o.png)

@@ -70,4 +70,4 @@ graph LR
 ```
 -->
 
-More on [milestones](https://github.com/thespacedoctor/soxs-pipeline/wiki/Milestones), [projects](https://github.com/thespacedoctor/soxs-pipeline/wiki/Projects) and [tasks](https://github.com/thespacedoctor/soxs-pipeline/wiki/Tasks)
+More on SOXS Pipeline [milestones](https://github.com/thespacedoctor/soxs-pipeline/wiki/Milestones), [projects](https://github.com/thespacedoctor/soxs-pipeline/wiki/Projects) and [tasks](https://github.com/thespacedoctor/soxs-pipeline/wiki/Tasks)

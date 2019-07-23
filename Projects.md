@@ -2,4 +2,4 @@ Breaking the pipeline down into concrete manageable projects helps keep us on ta
 
 [![](https://live.staticflickr.com/65535/48346357407_d2987f0b3e_b.jpg)](https://live.staticflickr.com/65535/48346357407_d2987f0b3e_b.jpg)
 
-Individual issues/tasks can be assigned to projects and by default will start in the `≣ queued` column. During our scheduled reviews we can move tasks into the `⥅ up next` and `► in progress` columns. Once tasks are closed they automatically move to the `↺ review` column. We check these tasks during the scheduled review, determine if any associated followup tasks need scheduled or documentation needs written/updated. Finally tasks are moved into the `☑︎done` column.
+Individual issues/tasks can be assigned to projects and by default will start in the `≣ queued` column. During our scheduled reviews we can move tasks into the `⥅ up next` and `► in progress` columns. Once tasks are closed they automatically move to the `↺ review` column. We check these tasks during scheduled reviews, determine any associated followup tasks or documentation needing written/updated. Finally tasks are moved into the `☑︎ done` column.

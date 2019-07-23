@@ -66,8 +66,8 @@ graph LR
     id1[Milestone]
 	 id2[Project]
 	 id3[Task]
-	 id3-->id1
-	 id3-->id2
-	 id2-->id1
+	 id3--\>id1
+	 id3--\>id2
+	 id2--\>id1
 ```
 -->

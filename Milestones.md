@@ -59,4 +59,4 @@ Deploying the pipeline to the various machines and locations where it's required
 
 Once the recipes have all been written it is time to wrap them up as CPL plugins (if this is not already the case) and get them to work within ESOReflex. A user manual will be written/completed and quick-start tutorials developed with the aid of demo SOXS-data. Once complete it's time to announce the pipeline release to potential users.
 
-More on SOXS Pipeline [projects](https://github.com/thespacedoctor/soxs-pipeline/wiki/Projects) and [tasks](https://github.com/thespacedoctor/soxs-pipeline/wiki/Tasks)
+More on SOXS Pipeline [projects](https://github.com/thespacedoctor/soxs-pipeline/wiki/Projects) and [tasks](https://github.com/thespacedoctor/soxs-pipeline/wiki/Tasks).

@@ -1,4 +1,4 @@
-Here are the development [milestones as implemented in this repo](https://github.com/thespacedoctor/soxs-pipeline/milestones?direction=asc&sort=title&state=open):
+See all the the [SOXS Pipeline development milestones here](https://github.com/thespacedoctor/soxs-pipeline/milestones?direction=asc&sort=title&state=open). Here is a little more information and the time-scales for each milestone.
 
 ## 01. Research 
 
@@ -58,3 +58,5 @@ Deploying the pipeline to the various machines and locations where it's required
 [Timeline 4 January 2021 - 24 September 2021](https://github.com/thespacedoctor/soxs-pipeline/milestone/10)
 
 Once the recipes have all been written it is time to wrap them up as CPL plugins (if this is not already the case) and get them to work within ESOReflex. A user manual will be written/completed and quick-start tutorials developed with the aid of demo SOXS-data. Once complete it's time to announce the pipeline release to potential users.
+
+More on SOXS Pipeline [projects](https://github.com/thespacedoctor/soxs-pipeline/wiki/Projects) and [tasks](https://github.com/thespacedoctor/soxs-pipeline/wiki/Tasks)

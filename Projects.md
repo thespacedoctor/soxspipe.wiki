@@ -5,3 +5,5 @@ Breaking the pipeline down into concrete manageable projects helps keep us on ta
 Individual issues/tasks can be assigned to projects and by default will start in the `≣ queued` column. During our scheduled reviews we can move tasks into the `⥅ up next` and `► in progress` columns. Once tasks are closed they automatically move to the `↺ review` column. We check these tasks during scheduled reviews, determine any associated followup tasks or documentation needing written/updated. Finally tasks are moved into the `☑︎ done` column.
 
 [See all project boards here](https://github.com/thespacedoctor/soxs-pipeline/projects?query=is%3Aopen+sort%3Aname-asc).
+
+More on SOXS Pipeline [milestones](https://github.com/thespacedoctor/soxs-pipeline/wiki/Milestones) and [tasks](https://github.com/thespacedoctor/soxs-pipeline/wiki/Tasks).

@@ -69,3 +69,5 @@ graph LR
 	 id2--\>id1
 ```
 -->
+
+More on [milestones](https://github.com/thespacedoctor/soxs-pipeline/wiki/Milestones), [projects](https://github.com/thespacedoctor/soxs-pipeline/wiki/Projects) and [tasks](https://github.com/thespacedoctor/soxs-pipeline/wiki/Tasks)

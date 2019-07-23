@@ -58,6 +58,9 @@ gantt
 
 The [`DEVELOPMENT STAGES` in the above chart are mapped against github milestones in this repo](https://github.com/thespacedoctor/soxs-pipeline/milestones?direction=asc&sort=due_date&state=open); projects and tasks (issues) can then be assigned to specific milestones.
 
+[![](https://live.staticflickr.com/65535/48355655547_9b4fb9b9e1_o.png)](https://live.staticflickr.com/65535/48355655547_9b4fb9b9e1_o.png)
+
+<!--- MARKUP USED TO GENERATE THE SCREENGRAB ABOVE - MERMAID DOESN'T WORK IN GITHUB
 ```mermaid
 graph LR
     id1[Milestone]
@@ -67,3 +70,4 @@ graph LR
 	 id3-->id2
 	 id2-->id1
 ```
+-->

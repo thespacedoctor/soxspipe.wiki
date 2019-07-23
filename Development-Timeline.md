@@ -53,3 +53,17 @@ gantt
        PA Chile                      :crit, done, 2021-09-24, 2d
 ```
 -->
+
+## Milestones, Projects and Tasks
+
+The [`DEVELOPMENT STAGES` in the above chart are mapped against github milestones in this repo](https://github.com/thespacedoctor/soxs-pipeline/milestones?direction=asc&sort=due_date&state=open); projects and tasks (issues) can then be assigned to specific milestones.
+
+```mermaid
+graph LR
+    id1[Milestone]
+	 id2[Project]
+	 id3[Task]
+	 id3-->id1
+	 id3-->id2
+	 id2-->id1
+```

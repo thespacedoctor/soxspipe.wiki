@@ -1,1 +1,2 @@
-Welcome to the soxs-pipeline wiki!
+- [Development Timeline](https://github.com/thespacedoctor/soxs-pipeline/wiki/Development-Timeline)
+- [Weekly Review Checklist](https://github.com/thespacedoctor/soxs-pipeline/wiki/Review-Checklist)

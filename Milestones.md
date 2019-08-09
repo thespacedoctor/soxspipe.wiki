@@ -22,6 +22,21 @@ This stage will also require the design and curation of standard test-suites of 
 
 Here we finally get to code our designs using unit-tested development.
 
+Here are the recipes scheduled to be implemented by May 2020
+
+**CCD Signature Removal - C**
+
+`soxs_lingain`- identify rogue pixels and measure detector gain  
+`soxs_mbias`- create a master bias frame  
+`soxs_mdark`- create a master dark frame (NIR arm only)  
+
+**2D Rectification and Wavelength Calibrations - C**
+
+`soxs_pinhole_wavelength` - generate an estimate of the central trace and dispersion-solution for each spectral order  
+`soxs_spec_mflat`- create a master flat-field frame and trace the spectral order edges  
+`soxs_2dmap`- generate a 2D pixel to wavelength/slit position transformation map  
+`soxs_line_check`- check the accuracy of the 2D transformation map and measure the instrument's spectral resolution
+
 ## 04. Testing v0.5
 
 [Timeline: 4 May 2020 --> 22 May 2020](https://github.com/thespacedoctor/soxs-pipeline/milestone/4)

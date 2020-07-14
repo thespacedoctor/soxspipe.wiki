@@ -6,8 +6,7 @@ Here's the pipeline development timeline as found in the [overall SOXS build sch
 
 Using the above schedule as a scaffold, here's a proposed higher-resolution development timeline.
 
-[![](https://live.staticflickr.com/65535/48355488036_0395930322_b.jpg)](https://live.staticflickr.com/65535/48355488036_0395930322_b.jpg)
-
+![https://live.staticflickr.com/65535/50111206073_da9be4a72b_o.png](https://live.staticflickr.com/65535/50111206073_da9be4a72b_o.png)
 <!--- MARKUP USED TO GENERATE THE SCREENGRAB ABOVE - MERMAID DOESN'T WORK IN GITHUB
 ```mermaid
 gantt

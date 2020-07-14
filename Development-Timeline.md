@@ -1,3 +1,5 @@
+**July 14, 2020: THIS TIMELINE NEED UPDATED WITH THE POST-COVID19 DEADLINES**
+
 Here's the pipeline development timeline as found in the [overall SOXS build schedule](https://github.com/thespacedoctor/soxs-pipeline/blob/master/planning/SOXS-Build-Schedule.pdf) (as of July 10, 2019, see page 6):
 
 [![](https://live.staticflickr.com/65535/48249821706_4a0972da53_o.png)](https://live.staticflickr.com/65535/48249821706_4a0972da53_o.png)
@@ -16,18 +18,16 @@ gantt
 
        section DEVELOPMENT STAGES
        Research                :active,    milestone1, 2019-07-01, 2019-10-11
-       Design                  :  milestone2, 2019-09-16 , 2019-12-19
-       Implementation v0.5     :  milestone3, 2020-01-07 , 2020-05-01
-       Testing  v0.5           :  milestone4, 2020-05-04 , 2020-05-22
-       Deployment  v0.5        :  milestone5, 2020-05-25 , 2020-05-29
-		 Implementation v1.0     :  milestone6, 2020-06-10 , 2020-11-27
-       Testing v1.0            :  milestone7, 2020-11-30 , 2020-12-18
-       Deployment v1.0         :  milestone8, 2020-12-21 , 2020-12-23
-       Public Release v1.x     :  milestone9, 2021-01-04 , 2021-09-24
+       Design                  : milestone2, 2019-09-16 , 2019-12-19
+       Implementation v0.5     : milestone3, 2020-01-07 , 2020-10-02
+       Testing & Deployment v0.5  : milestone4, 2020-10-05 , 2020-10-23
+    		 Implementation v1.0     : milestone5, 2020-10-26 , 2021-04-23
+       Testing & Deployment v1.0  :  milestone6, 2021-04-26 , 2021-05-14
+       Public Release v1.x     :  milestone7, 2021-05-17 , 2021-09-24
 
 		 section DEADLINES
-		 v0.5 Release :	active, 2020-05-29, 2d
-		 v1.0 Release :	active, 2020-12-23, 2d
+		 v0.5 Release :	active, 2020-10-23, 2d
+		 v1.0 Release :	active, 2021-05-14, 2d
 		 v1.x Public Release   :	active, 2021-09-24, 2d
 
        section INSTRUMENTATION STAGES

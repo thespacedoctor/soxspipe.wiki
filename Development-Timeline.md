@@ -2,13 +2,11 @@
 
 Here's the pipeline development timeline as found in the [overall SOXS build schedule](https://github.com/thespacedoctor/soxs-pipeline/blob/master/planning/SOXS-Build-Schedule.pdf) (as of July 10, 2019, see page 6):
 
-![https://live.staticflickr.com/65535/50111206073_da9be4a72b_o.png](https://live.staticflickr.com/65535/50111206073_da9be4a72b_o.png)
-
+[![](https://live.staticflickr.com/65535/48249821706_4a0972da53_o.png)](https://live.staticflickr.com/65535/48249821706_4a0972da53_o.png)
 
 Using the above schedule as a scaffold, here's a proposed higher-resolution development timeline.
 
-![https://live.staticflickr.com/65535/50111206073_da9be4a72b_o.png](https://live.staticflickr.com/65535/50111206073_da9be4a72b_o.png)
-
+[![](https://live.staticflickr.com/65535/48355488036_0395930322_b.jpg)](https://live.staticflickr.com/65535/48355488036_0395930322_b.jpg)
 
 <!--- MARKUP USED TO GENERATE THE SCREENGRAB ABOVE - MERMAID DOESN'T WORK IN GITHUB
 ```mermaid
